@@ -1,0 +1,82 @@
+{
+  "step": "2.50",
+  "timestamp_utc": "2026-11-23T12:40:38.343316+00:00",
+  "verification_type": "semantic_equivalence",
+  "note": "Generated fact surrogate IDs may differ; all business keys and analytical values are compared.",
+  "results": {
+    "dim_date": {
+      "passed": true,
+      "candidate_rows": 92,
+      "reference_rows": 92,
+      "excluded_columns": [],
+      "mismatched_groups": 0
+    },
+    "dim_market": {
+      "passed": true,
+      "candidate_rows": 27,
+      "reference_rows": 27,
+      "excluded_columns": [],
+      "mismatched_groups": 0
+    },
+    "dim_commodity": {
+      "passed": true,
+      "candidate_rows": 7,
+      "reference_rows": 7,
+      "excluded_columns": [],
+      "mismatched_groups": 0
+    },
+    "fact_food_prices": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "excluded_columns": [
+        "food_price_fact_key"
+      ],
+      "mismatched_groups": 0
+    },
+    "vw_food_prices_detail": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "excluded_columns": [
+        "food_price_fact_key"
+      ],
+      "mismatched_groups": 0
+    },
+    "vw_monthly_commodity_prices": {
+      "passed": false,
+      "candidate_rows": 433,
+      "reference_rows": 433,
+      "excluded_columns": [],
+      "mismatched_groups": 526
+    },
+    "vw_market_commodity_prices": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "excluded_columns": [],
+      "mismatched_groups": 0
+    },
+    "vw_monthly_macro_indicators": {
+      "passed": true,
+      "candidate_rows": 92,
+      "reference_rows": 92,
+      "excluded_columns": [],
+      "mismatched_groups": 0
+    },
+    "vw_yearly_coverage": {
+      "passed": true,
+      "candidate_rows": 8,
+      "reference_rows": 8,
+      "excluded_columns": [],
+      "mismatched_groups": 0
+    },
+    "candidate_keys": true,
+    "reference_keys": true,
+    "constraints_dim_date": true,
+    "constraints_dim_market": true,
+    "constraints_dim_commodity": true,
+    "constraints_fact_food_prices": true
+  },
+  "overall_pass": false
+}

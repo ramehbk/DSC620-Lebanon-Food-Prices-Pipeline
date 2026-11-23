@@ -1,0 +1,14 @@
+{
+  "dataset": "Lebanon - Real Time Prices",
+  "resource": "Real Time Currency Prices for Lebanon",
+  "source_url": "https://data.humdata.org/dataset/2a263d61-1334-423a-a2de-24f064b9c0fc/resource/dbe15836-42b3-4ea5-82c4-dd5fb9107ef6/download/real-time-currency-prices-for-lebanon.csv",
+  "retrieved_at_utc": "2026-11-23T11:27:37.323547+00:00",
+  "http_status": 200,
+  "raw_file": "data/raw/world_bank_unofficial_fx_original.csv",
+  "format": "CSV",
+  "file_size_bytes": 976475,
+  "sha256": "8a881831e5ae7c51c310767b56bd2000a849337f07be1d07c59ef85a59830e02",
+  "row_count": 4928,
+  "column_count": 75,
+  "license": "Creative Commons Attribution International (CC BY)"
+}

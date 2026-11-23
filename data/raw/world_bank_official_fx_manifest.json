@@ -1,0 +1,12 @@
+{
+  "source": "World Bank Indicators API",
+  "indicator": "PA.NUS.FCRF",
+  "country": "Lebanon",
+  "period": "2019\u20132026",
+  "source_url": "https://api.worldbank.org/v2/country/LBN/indicator/PA.NUS.FCRF?format=json&per_page=100&date=2019%3A2026",
+  "retrieved_at_utc": "2026-11-23T11:51:20.089259+00:00",
+  "http_status": 200,
+  "bytes": 1695,
+  "sha256": "00bc262f9e4e78dfc5ca532f2ef5c1fbc8aa1f02503aac8fa13fca0d75bfe6f3",
+  "raw_file": "world_bank_official_fx_2019_2026_original.json"
+}

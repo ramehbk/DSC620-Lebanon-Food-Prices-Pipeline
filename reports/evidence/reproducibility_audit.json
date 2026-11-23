@@ -1,0 +1,287 @@
+{
+  "src/extract": [],
+  "src/transform": [],
+  "src/quality": [
+    {
+      "name": "integration_checks.py",
+      "size_bytes": 3276
+    }
+  ],
+  "src/warehouse": [
+    {
+      "name": "analytical_views.sql",
+      "size_bytes": 3360
+    },
+    {
+      "name": "warehouse_quality_checks.sql",
+      "size_bytes": 3342
+    }
+  ],
+  "dashboard": [
+    {
+      "name": "app.py",
+      "size_bytes": 8414
+    },
+    {
+      "name": "app_before_layout_update.py",
+      "size_bytes": 7505
+    }
+  ],
+  "tests": [],
+  "data/raw": [
+    {
+      "name": "cas_cpi_2019_01_manifest.json",
+      "size_bytes": 444
+    },
+    {
+      "name": "cas_cpi_2019_01_original.json",
+      "size_bytes": 505151
+    },
+    {
+      "name": "cas_cpi_2019_02_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_02_original.json",
+      "size_bytes": 512871
+    },
+    {
+      "name": "cas_cpi_2019_03_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_03_original.json",
+      "size_bytes": 520609
+    },
+    {
+      "name": "cas_cpi_2019_04_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_04_original.json",
+      "size_bytes": 528319
+    },
+    {
+      "name": "cas_cpi_2019_05_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_05_original.json",
+      "size_bytes": 535963
+    },
+    {
+      "name": "cas_cpi_2019_06_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_06_original.json",
+      "size_bytes": 543675
+    },
+    {
+      "name": "cas_cpi_2019_07_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_07_original.json",
+      "size_bytes": 551407
+    },
+    {
+      "name": "cas_cpi_2019_08_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_08_original.json",
+      "size_bytes": 559114
+    },
+    {
+      "name": "cas_cpi_2019_09_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2019_09_original.json",
+      "size_bytes": 566844
+    },
+    {
+      "name": "cas_cpi_2019_10_manifest.json",
+      "size_bytes": 428
+    },
+    {
+      "name": "cas_cpi_2019_10_original.json",
+      "size_bytes": 574555
+    },
+    {
+      "name": "cas_cpi_2019_11_manifest.json",
+      "size_bytes": 428
+    },
+    {
+      "name": "cas_cpi_2019_11_original.json",
+      "size_bytes": 582246
+    },
+    {
+      "name": "cas_cpi_2019_12_manifest.json",
+      "size_bytes": 428
+    },
+    {
+      "name": "cas_cpi_2019_12_original.json",
+      "size_bytes": 589908
+    },
+    {
+      "name": "cas_cpi_2020_01_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_01_original.json",
+      "size_bytes": 597611
+    },
+    {
+      "name": "cas_cpi_2020_02_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_02_original.json",
+      "size_bytes": 605325
+    },
+    {
+      "name": "cas_cpi_2020_03_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_03_original.json",
+      "size_bytes": 605403
+    },
+    {
+      "name": "cas_cpi_2020_04_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_04_original.json",
+      "size_bytes": 605311
+    },
+    {
+      "name": "cas_cpi_2020_05_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_05_original.json",
+      "size_bytes": 602947
+    },
+    {
+      "name": "cas_cpi_2020_06_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_06_original.json",
+      "size_bytes": 602890
+    },
+    {
+      "name": "cas_cpi_2020_07_manifest.json",
+      "size_bytes": 427
+    },
+    {
+      "name": "cas_cpi_2020_07_original.json",
+      "size_bytes": 602870
+    },
+    {
+      "name": "cas_cpi_bootstrap_manifest.json",
+      "size_bytes": 432
+    },
+    {
+      "name": "cas_cpi_bootstrap_original.json",
+      "size_bytes": 619635
+    },
+    {
+      "name": "wfp_food_prices_manifest.json",
+      "size_bytes": 590
+    },
+    {
+      "name": "wfp_food_prices_original.csv",
+      "size_bytes": 5186697
+    },
+    {
+      "name": "world_bank_official_fx_2019_2026_original.json",
+      "size_bytes": 1695
+    },
+    {
+      "name": "world_bank_official_fx_manifest.json",
+      "size_bytes": 492
+    },
+    {
+      "name": "world_bank_unofficial_fx_manifest.json",
+      "size_bytes": 668
+    },
+    {
+      "name": "world_bank_unofficial_fx_original.csv",
+      "size_bytes": 976475
+    }
+  ],
+  "data/staging": [
+    {
+      "name": "cas_food_cpi_bootstrap.parquet",
+      "size_bytes": 8892
+    },
+    {
+      "name": "cas_food_cpi_monthly.parquet",
+      "size_bytes": 10214
+    },
+    {
+      "name": "cas_food_cpi_monthly_rules.json",
+      "size_bytes": 628
+    },
+    {
+      "name": "cas_food_cpi_rules.json",
+      "size_bytes": 621
+    },
+    {
+      "name": "unofficial_fx_monthly.parquet",
+      "size_bytes": 3201
+    },
+    {
+      "name": "unofficial_fx_transformation_rules.json",
+      "size_bytes": 425
+    },
+    {
+      "name": "wfp_staple_prices.parquet",
+      "size_bytes": 140479
+    },
+    {
+      "name": "wfp_transformation_rules.json",
+      "size_bytes": 1239
+    },
+    {
+      "name": "wfp_with_unofficial_fx.parquet",
+      "size_bytes": 204903
+    },
+    {
+      "name": "world_bank_official_fx_annual.parquet",
+      "size_bytes": 3530
+    }
+  ],
+  "data/processed": [
+    {
+      "name": "food_prices_integrated.parquet",
+      "size_bytes": 213715
+    },
+    {
+      "name": "integration_rules.json",
+      "size_bytes": 664
+    },
+    {
+      "name": "lebanon_food_prices.duckdb",
+      "size_bytes": 4993024
+    }
+  ],
+  "reports/evidence": [
+    {
+      "name": "dashboard_functional_tests.json",
+      "size_bytes": 894
+    },
+    {
+      "name": "integration_quality_report.json",
+      "size_bytes": 2428
+    },
+    {
+      "name": "warehouse_quality_report.json",
+      "size_bytes": 1915
+    }
+  ]
+}

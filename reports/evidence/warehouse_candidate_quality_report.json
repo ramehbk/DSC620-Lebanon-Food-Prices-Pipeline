@@ -1,0 +1,131 @@
+{
+  "timestamp_utc": "2026-11-23T12:42:35.807399+00:00",
+  "database": "/content/DSC620_Food_Prices_Lebanon/data/processed/lebanon_food_prices_candidate.duckdb",
+  "sql_file": "/content/DSC620_Food_Prices_Lebanon/src/warehouse/warehouse_quality_checks.sql",
+  "total_checks": 20,
+  "passed_checks": 20,
+  "failed_checks": 0,
+  "overall_pass": true,
+  "checks": [
+    {
+      "check_number": 1,
+      "description": "Fact table contains 6935 rows",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 2,
+      "description": "Date dimension contains 92 rows",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 3,
+      "description": "Market dimension contains 27 rows",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 4,
+      "description": "Commodity dimension contains 7 rows",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 5,
+      "description": "Date dimension keys are unique",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 6,
+      "description": "Market dimension keys are unique",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 7,
+      "description": "Commodity dimension keys are unique",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 8,
+      "description": "Fact surrogate keys are unique",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 9,
+      "description": "Fact business grain is unique",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 10,
+      "description": "No orphan date foreign keys",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 11,
+      "description": "No orphan market foreign keys",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 12,
+      "description": "No orphan commodity foreign keys",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 13,
+      "description": "All standardized prices are positive",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 14,
+      "description": "All unofficial FX rates are positive",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 15,
+      "description": "Exactly 63 missing CPI records",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 16,
+      "description": "Missing CPI occurs only in May 2020",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 17,
+      "description": "Exactly 320 missing official FX records",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 18,
+      "description": "Missing official FX occurs only in 2026",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 19,
+      "description": "Full star join preserves fact count",
+      "passed": true,
+      "returned_value": "True"
+    },
+    {
+      "check_number": 20,
+      "description": "USD conversions are consistent",
+      "passed": true,
+      "returned_value": "True"
+    }
+  ]
+}

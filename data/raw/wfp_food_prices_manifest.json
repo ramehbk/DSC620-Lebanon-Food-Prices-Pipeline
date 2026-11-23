@@ -1,0 +1,12 @@
+{
+  "dataset": "Lebanon - Food Prices",
+  "source_url": "https://data.humdata.org/dataset/db0b4fb1-ce11-458e-94e0-3342365a117a/resource/772bc34e-1327-4ada-b2eb-e72020a546f2/download/wfp_food_prices_lbn.csv",
+  "retrieved_at_utc": "2026-11-23T11:31:01.631932+00:00",
+  "http_status": 200,
+  "raw_file": "data/raw/wfp_food_prices_original.csv",
+  "row_count": 40702,
+  "column_count": 16,
+  "file_size_bytes": 5186697,
+  "sha256": "23b2c20ef22494989c68c065117e4ccfc592d8f2b20d1a6a3c67e79c06683f20",
+  "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"
+}

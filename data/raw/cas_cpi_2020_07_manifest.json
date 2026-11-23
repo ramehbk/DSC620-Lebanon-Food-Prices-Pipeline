@@ -1,0 +1,10 @@
+{
+  "source": "Central Administration of Statistics Lebanon",
+  "requested_month": "2020-07",
+  "source_url": "https://www.cas.gov.lb/wp-json/cas-cpi/v2/view?v=00ebb49673e4&tab=cpi&year=2020&month=7",
+  "retrieved_at_utc": "2026-11-23T11:48:10.106387+00:00",
+  "http_status": 200,
+  "bytes": 602870,
+  "sha256": "fe94e14306baaa0f396dd5d4261d44a7acf57976ac5ceaaf808cb5f02a394692",
+  "raw_file": "cas_cpi_2020_07_original.json"
+}

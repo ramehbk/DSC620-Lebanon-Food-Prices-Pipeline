@@ -1,0 +1,44 @@
+{
+  "step": "2.32",
+  "total_tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "Bread price chart contains data",
+      "status": "PASS"
+    },
+    {
+      "test": "Market coverage chart contains data",
+      "status": "PASS"
+    },
+    {
+      "test": "USD conversion changes plotted values",
+      "status": "PASS"
+    },
+    {
+      "test": "Specific market filter produces data",
+      "status": "PASS"
+    },
+    {
+      "test": "Specific market coverage never exceeds one",
+      "status": "PASS"
+    },
+    {
+      "test": "Oil commodity selection produces data",
+      "status": "PASS"
+    },
+    {
+      "test": "Exchange-rate chart contains two series",
+      "status": "PASS"
+    },
+    {
+      "test": "Food CPI chart contains data",
+      "status": "PASS"
+    },
+    {
+      "test": "Yearly coverage contains eight years",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-11-23T12:53:48.584804+00:00",
+  "total_checks": 6,
+  "passed": 6,
+  "failed": 0,
+  "overall_pass": true,
+  "checks": [
+    {
+      "name": "Dashboard HTTP startup",
+      "passed": true
+    },
+    {
+      "name": "Dash layout endpoint",
+      "passed": true
+    },
+    {
+      "name": "Dropdown component",
+      "passed": true
+    },
+    {
+      "name": "RadioItems component",
+      "passed": true
+    },
+    {
+      "name": "Graph component",
+      "passed": true
+    },
+    {
+      "name": "Dash callback dependencies",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "timestamp_utc": "2026-11-23T12:48:46.753206+00:00",
+  "overall_status": "PASS",
+  "records": 6935,
+  "columns": 30,
+  "raw_checks_passed": 23,
+  "integration_checks_passed": 22,
+  "warehouse_checks_passed": 20,
+  "duration_seconds": 1.06,
+  "steps": [
+    {
+      "step": "1. Validate immutable raw sources",
+      "status": "PASS",
+      "duration_seconds": 0.07
+    },
+    {
+      "step": "2. Transform WFP food prices",
+      "status": "PASS",
+      "duration_seconds": 0.2
+    },
+    {
+      "step": "3. Transform unofficial exchange rates",
+      "status": "PASS",
+      "duration_seconds": 0.05
+    },
+    {
+      "step": "4. Transform CAS food CPI",
+      "status": "PASS",
+      "duration_seconds": 0.26
+    },
+    {
+      "step": "5. Transform World Bank official FX",
+      "status": "PASS",
+      "duration_seconds": 0.0
+    },
+    {
+      "step": "6. Integrate four sources",
+      "status": "PASS",
+      "duration_seconds": 0.08
+    },
+    {
+      "step": "7. Run integration quality checks",
+      "status": "PASS",
+      "duration_seconds": 0.01
+    },
+    {
+      "step": "8. Build DuckDB star schema",
+      "status": "PASS",
+      "duration_seconds": 0.3
+    },
+    {
+      "step": "9. Run warehouse SQL quality checks",
+      "status": "PASS",
+      "duration_seconds": 0.04
+    }
+  ]
+}

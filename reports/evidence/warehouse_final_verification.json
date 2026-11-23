@@ -1,0 +1,84 @@
+{
+  "step": "2.52",
+  "timestamp_utc": "2026-11-23T12:41:38.844589+00:00",
+  "comparison": "business-key-aligned, tolerance-aware",
+  "numeric_rtol": 1e-10,
+  "numeric_atol": 1e-08,
+  "results": {
+    "dim_date": {
+      "passed": true,
+      "candidate_rows": 92,
+      "reference_rows": 92,
+      "different_columns": []
+    },
+    "dim_market": {
+      "passed": true,
+      "candidate_rows": 27,
+      "reference_rows": 27,
+      "different_columns": []
+    },
+    "dim_commodity": {
+      "passed": true,
+      "candidate_rows": 7,
+      "reference_rows": 7,
+      "different_columns": []
+    },
+    "fact_food_prices": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "different_columns": []
+    },
+    "vw_food_prices_detail": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "different_columns": []
+    },
+    "vw_monthly_commodity_prices": {
+      "passed": true,
+      "candidate_rows": 433,
+      "reference_rows": 433,
+      "different_columns": []
+    },
+    "vw_market_commodity_prices": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "different_columns": []
+    },
+    "vw_monthly_macro_indicators": {
+      "passed": true,
+      "candidate_rows": 92,
+      "reference_rows": 92,
+      "different_columns": []
+    },
+    "vw_yearly_coverage": {
+      "passed": true,
+      "candidate_rows": 8,
+      "reference_rows": 8,
+      "different_columns": []
+    },
+    "constraints_dim_date": {
+      "passed": true
+    },
+    "constraints_dim_market": {
+      "passed": true
+    },
+    "constraints_dim_commodity": {
+      "passed": true
+    },
+    "constraints_fact_food_prices": {
+      "passed": true
+    },
+    "candidate_fact_keys": {
+      "passed": true,
+      "rows": 6935
+    },
+    "reference_fact_keys": {
+      "passed": true,
+      "rows": 6935
+    }
+  },
+  "overall_pass": true
+}

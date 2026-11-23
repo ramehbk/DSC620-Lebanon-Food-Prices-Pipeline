@@ -1,0 +1,10 @@
+{
+  "source": "Central Administration of Statistics Lebanon",
+  "dataset": "Consumer Price Index bootstrap metadata",
+  "source_url": "https://www.cas.gov.lb/wp-json/cas-cpi/v2/bootstrap?v=00ebb49673e4",
+  "retrieved_at_utc": "2026-11-23T11:37:55.205364+00:00",
+  "http_status": 200,
+  "bytes": 619635,
+  "sha256": "24e1d8760b2eab7b7befcb875ffb9b819e628f4a81b68ba62628c83d48253391",
+  "raw_file": "cas_cpi_bootstrap_original.json"
+}

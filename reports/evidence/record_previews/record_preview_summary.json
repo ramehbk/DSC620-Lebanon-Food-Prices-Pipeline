@@ -1,0 +1,42 @@
+[
+  {
+    "source": "01_wfp_food_prices",
+    "total_records": 6935,
+    "preview_records": 50,
+    "columns": 20,
+    "csv_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/01_wfp_food_prices_preview.csv",
+    "text_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/01_wfp_food_prices_preview.txt"
+  },
+  {
+    "source": "02_unofficial_exchange_rates",
+    "total_records": 92,
+    "preview_records": 50,
+    "columns": 2,
+    "csv_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/02_unofficial_exchange_rates_preview.csv",
+    "text_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/02_unofficial_exchange_rates_preview.txt"
+  },
+  {
+    "source": "03_cas_food_cpi",
+    "total_records": 93,
+    "preview_records": 50,
+    "columns": 10,
+    "csv_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/03_cas_food_cpi_preview.csv",
+    "text_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/03_cas_food_cpi_preview.txt"
+  },
+  {
+    "source": "04_world_bank_official_fx",
+    "total_records": 7,
+    "preview_records": 7,
+    "columns": 5,
+    "csv_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/04_world_bank_official_fx_preview.csv",
+    "text_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/04_world_bank_official_fx_preview.txt"
+  },
+  {
+    "source": "05_integrated_dataset",
+    "total_records": 6935,
+    "preview_records": 50,
+    "columns": 30,
+    "csv_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/05_integrated_dataset_preview.csv",
+    "text_file": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/record_previews/05_integrated_dataset_preview.txt"
+  }
+]

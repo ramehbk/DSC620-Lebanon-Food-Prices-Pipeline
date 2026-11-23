@@ -1,0 +1,184 @@
+{
+  "generated_at_utc": "2026-11-23T12:57:57.341899+00:00",
+  "warehouse": "pipeline_warehouse.duckdb",
+  "yearly_coverage": [
+    {
+      "year": 2019,
+      "observations": 770,
+      "markets": 26,
+      "commodities": 3
+    },
+    {
+      "year": 2020,
+      "observations": 771,
+      "markets": 26,
+      "commodities": 3
+    },
+    {
+      "year": 2021,
+      "observations": 1495,
+      "markets": 24,
+      "commodities": 6
+    },
+    {
+      "year": 2022,
+      "observations": 1706,
+      "markets": 26,
+      "commodities": 7
+    },
+    {
+      "year": 2023,
+      "observations": 913,
+      "markets": 27,
+      "commodities": 5
+    },
+    {
+      "year": 2024,
+      "observations": 480,
+      "markets": 8,
+      "commodities": 5
+    },
+    {
+      "year": 2025,
+      "observations": 480,
+      "markets": 8,
+      "commodities": 5
+    },
+    {
+      "year": 2026,
+      "observations": 320,
+      "markets": 8,
+      "commodities": 5
+    }
+  ],
+  "unofficial_fx_summary": [
+    {
+      "first_month": "2019-01-15T00:00:00.000",
+      "last_month": "2026-08-15T00:00:00.000",
+      "minimum_rate": 1515.0,
+      "maximum_rate": 98264.52
+    }
+  ],
+  "food_cpi_coverage": [
+    {
+      "observed_months": 92,
+      "months_with_cpi": 91,
+      "months_without_cpi": 1
+    }
+  ],
+  "commodity_coverage": [
+    {
+      "commodity": "Oil (sunflower)",
+      "unit": "5 L",
+      "standard_unit": "liter",
+      "observations": 1403,
+      "markets": 27,
+      "first_month": "2019-01-15T00:00:00.000",
+      "last_month": "2026-08-15T00:00:00.000",
+      "average_standard_price_lbp": 72101.68
+    },
+    {
+      "commodity": "Lentils (red)",
+      "unit": "KG",
+      "standard_unit": "kg",
+      "observations": 1102,
+      "markets": 26,
+      "first_month": "2019-01-15T00:00:00.000",
+      "last_month": "2022-12-15T00:00:00.000",
+      "average_standard_price_lbp": 18676.28
+    },
+    {
+      "commodity": "Lentils (green)",
+      "unit": "KG",
+      "standard_unit": "kg",
+      "observations": 1075,
+      "markets": 26,
+      "first_month": "2019-01-15T00:00:00.000",
+      "last_month": "2022-12-15T00:00:00.000",
+      "average_standard_price_lbp": 19255.59
+    },
+    {
+      "commodity": "Sugar (white)",
+      "unit": "5 KG",
+      "standard_unit": "kg",
+      "observations": 961,
+      "markets": 27,
+      "first_month": "2021-03-15T00:00:00.000",
+      "last_month": "2026-08-15T00:00:00.000",
+      "average_standard_price_lbp": 50755.0
+    },
+    {
+      "commodity": "Rice (imported, Egyptian)",
+      "unit": "900 G",
+      "standard_unit": "kg",
+      "observations": 948,
+      "markets": 27,
+      "first_month": "2021-03-15T00:00:00.000",
+      "last_month": "2026-08-15T00:00:00.000",
+      "average_standard_price_lbp": 55341.58
+    },
+    {
+      "commodity": "Bread (pita)",
+      "unit": "800 G",
+      "standard_unit": "kg",
+      "observations": 929,
+      "markets": 27,
+      "first_month": "2021-03-15T00:00:00.000",
+      "last_month": "2026-08-15T00:00:00.000",
+      "average_standard_price_lbp": 38557.49
+    },
+    {
+      "commodity": "Lentils",
+      "unit": "900 G",
+      "standard_unit": "kg",
+      "observations": 517,
+      "markets": 27,
+      "first_month": "2022-10-15T00:00:00.000",
+      "last_month": "2026-08-15T00:00:00.000",
+      "average_standard_price_lbp": 145245.39
+    }
+  ],
+  "latest_month_snapshot": [
+    {
+      "commodity": "Bread (pita)",
+      "standard_unit": "kg",
+      "observations": 8,
+      "average_price_lbp": 105658.36,
+      "average_price_usd": 1.1805
+    },
+    {
+      "commodity": "Lentils",
+      "standard_unit": "kg",
+      "observations": 8,
+      "average_price_lbp": 174940.46,
+      "average_price_usd": 1.9545
+    },
+    {
+      "commodity": "Oil (sunflower)",
+      "standard_unit": "liter",
+      "observations": 8,
+      "average_price_lbp": 205367.18,
+      "average_price_usd": 2.2945
+    },
+    {
+      "commodity": "Rice (imported, Egyptian)",
+      "standard_unit": "kg",
+      "observations": 8,
+      "average_price_lbp": 107568.38,
+      "average_price_usd": 1.2018
+    },
+    {
+      "commodity": "Sugar (white)",
+      "standard_unit": "kg",
+      "observations": 8,
+      "average_price_lbp": 83817.58,
+      "average_price_usd": 0.9365
+    }
+  ],
+  "missing_indicators": [
+    {
+      "missing_food_cpi_rows": 63.0,
+      "missing_official_fx_rows": 320.0
+    }
+  ]
+}

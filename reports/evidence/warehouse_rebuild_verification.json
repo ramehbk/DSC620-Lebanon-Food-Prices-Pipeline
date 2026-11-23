@@ -1,0 +1,211 @@
+{
+  "step": "2.48",
+  "timestamp_utc": "2026-11-23T12:39:25.564561+00:00",
+  "candidate": "/content/DSC620_Food_Prices_Lebanon/data/processed/lebanon_food_prices_candidate.duckdb",
+  "reference": "/content/DSC620_Food_Prices_Lebanon/data/processed/lebanon_food_prices.duckdb",
+  "results": {
+    "dim_date": {
+      "passed": true,
+      "candidate_rows": 92,
+      "reference_rows": 92,
+      "mismatched_groups": 0
+    },
+    "dim_market": {
+      "passed": true,
+      "candidate_rows": 27,
+      "reference_rows": 27,
+      "mismatched_groups": 0
+    },
+    "dim_commodity": {
+      "passed": true,
+      "candidate_rows": 7,
+      "reference_rows": 7,
+      "mismatched_groups": 0
+    },
+    "fact_food_prices": {
+      "passed": false,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "mismatched_groups": 13416
+    },
+    "vw_food_prices_detail": {
+      "passed": false,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "mismatched_groups": 13416
+    },
+    "vw_monthly_commodity_prices": {
+      "passed": false,
+      "candidate_rows": 433,
+      "reference_rows": 433,
+      "mismatched_groups": 526
+    },
+    "vw_market_commodity_prices": {
+      "passed": true,
+      "candidate_rows": 6935,
+      "reference_rows": 6935,
+      "mismatched_groups": 0
+    },
+    "vw_monthly_macro_indicators": {
+      "passed": true,
+      "candidate_rows": 92,
+      "reference_rows": 92,
+      "mismatched_groups": 0
+    },
+    "vw_yearly_coverage": {
+      "passed": true,
+      "candidate_rows": 8,
+      "reference_rows": 8,
+      "mismatched_groups": 0
+    },
+    "constraints_dim_date": {
+      "passed": true,
+      "candidate": [
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(date_key)"
+        ]
+      ],
+      "reference": [
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(date_key)"
+        ]
+      ]
+    },
+    "constraints_dim_market": {
+      "passed": true,
+      "candidate": [
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(market_key)"
+        ]
+      ],
+      "reference": [
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(market_key)"
+        ]
+      ]
+    },
+    "constraints_dim_commodity": {
+      "passed": true,
+      "candidate": [
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(commodity_key)"
+        ]
+      ],
+      "reference": [
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(commodity_key)"
+        ]
+      ]
+    },
+    "constraints_fact_food_prices": {
+      "passed": true,
+      "candidate": [
+        [
+          "FOREIGN KEY",
+          "FOREIGN KEY (commodity_key) REFERENCES dim_commodity(commodity_key)"
+        ],
+        [
+          "FOREIGN KEY",
+          "FOREIGN KEY (date_key) REFERENCES dim_date(date_key)"
+        ],
+        [
+          "FOREIGN KEY",
+          "FOREIGN KEY (market_key) REFERENCES dim_market(market_key)"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(food_price_fact_key)"
+        ],
+        [
+          "UNIQUE",
+          "UNIQUE(date_key, market_key, commodity_key)"
+        ]
+      ],
+      "reference": [
+        [
+          "FOREIGN KEY",
+          "FOREIGN KEY (commodity_key) REFERENCES dim_commodity(commodity_key)"
+        ],
+        [
+          "FOREIGN KEY",
+          "FOREIGN KEY (date_key) REFERENCES dim_date(date_key)"
+        ],
+        [
+          "FOREIGN KEY",
+          "FOREIGN KEY (market_key) REFERENCES dim_market(market_key)"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "NOT NULL",
+          "NOT NULL"
+        ],
+        [
+          "PRIMARY KEY",
+          "PRIMARY KEY(food_price_fact_key)"
+        ],
+        [
+          "UNIQUE",
+          "UNIQUE(date_key, market_key, commodity_key)"
+        ]
+      ]
+    }
+  },
+  "overall_pass": false
+}

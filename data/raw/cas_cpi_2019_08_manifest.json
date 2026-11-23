@@ -1,0 +1,10 @@
+{
+  "source": "Central Administration of Statistics Lebanon",
+  "requested_month": "2019-08",
+  "source_url": "https://www.cas.gov.lb/wp-json/cas-cpi/v2/view?v=00ebb49673e4&tab=cpi&year=2019&month=8",
+  "retrieved_at_utc": "2026-11-23T11:47:27.614442+00:00",
+  "http_status": 200,
+  "bytes": 559114,
+  "sha256": "d2d41e4da82e5cee4ea4b82a139bc6877a35e0d816764859803b8f8d1988acf4",
+  "raw_file": "cas_cpi_2019_08_original.json"
+}

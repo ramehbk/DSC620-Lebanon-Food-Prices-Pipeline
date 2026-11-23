@@ -1,0 +1,89 @@
+{
+  "executed_at_utc": "2026-11-23T11:55:29.344531+00:00",
+  "database": "lebanon_food_prices.duckdb",
+  "total_tests": 20,
+  "passed": 20,
+  "failed_or_error": 0,
+  "results": [
+    {
+      "test": "Fact table contains 6935 rows",
+      "status": "PASS"
+    },
+    {
+      "test": "Date dimension contains 92 rows",
+      "status": "PASS"
+    },
+    {
+      "test": "Market dimension contains 27 rows",
+      "status": "PASS"
+    },
+    {
+      "test": "Commodity dimension contains 7 rows",
+      "status": "PASS"
+    },
+    {
+      "test": "Date dimension keys are unique",
+      "status": "PASS"
+    },
+    {
+      "test": "Market dimension keys are unique",
+      "status": "PASS"
+    },
+    {
+      "test": "Commodity dimension keys are unique",
+      "status": "PASS"
+    },
+    {
+      "test": "Fact surrogate keys are unique",
+      "status": "PASS"
+    },
+    {
+      "test": "Fact business grain is unique",
+      "status": "PASS"
+    },
+    {
+      "test": "No orphan date foreign keys",
+      "status": "PASS"
+    },
+    {
+      "test": "No orphan market foreign keys",
+      "status": "PASS"
+    },
+    {
+      "test": "No orphan commodity foreign keys",
+      "status": "PASS"
+    },
+    {
+      "test": "All standardized prices are positive",
+      "status": "PASS"
+    },
+    {
+      "test": "All unofficial FX rates are positive",
+      "status": "PASS"
+    },
+    {
+      "test": "Exactly 63 missing CPI records",
+      "status": "PASS"
+    },
+    {
+      "test": "Missing CPI occurs only in May 2020",
+      "status": "PASS"
+    },
+    {
+      "test": "Exactly 320 missing official FX records",
+      "status": "PASS"
+    },
+    {
+      "test": "Missing official FX occurs only in 2026",
+      "status": "PASS"
+    },
+    {
+      "test": "Full star join preserves fact count",
+      "status": "PASS"
+    },
+    {
+      "test": "USD conversions are consistent",
+      "status": "PASS"
+    }
+  ]
+}

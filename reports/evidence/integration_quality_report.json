@@ -1,0 +1,119 @@
+{
+  "executed_at_utc": "2026-11-23T11:53:58.296472+00:00",
+  "dataset": "food_prices_integrated.parquet",
+  "total_tests": 22,
+  "passed": 22,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "Expected record count",
+      "status": "PASS",
+      "details": "Actual: 6935"
+    },
+    {
+      "test": "Unique fact grain",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "No missing grain keys",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Monthly date normalization",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "WFP prices positive",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Standardized LBP prices positive",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Package quantities positive",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Valid standardized units",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "All records retail and actual",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Currency is LBP",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Unofficial FX positive and complete",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "USD conversion mathematically correct",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "CPI missing only in May 2020",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "CPI missing count equals 63",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Observed CPI values positive",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Official FX missing only in 2026",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Official FX missing count equals 320",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Observed official FX positive",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Official/unofficial FX ratio correct",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Expected monthly coverage",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Seven commodity variants",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "27 distinct WFP markets",
+      "status": "PASS",
+      "details": ""
+    }
+  ]
+}

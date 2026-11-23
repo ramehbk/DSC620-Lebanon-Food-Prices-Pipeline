@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-11-23T12:50:57.080131+00:00",
+  "total_tests": 16,
+  "passed": 16,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit_code": 0,
+  "overall_status": "PASS",
+  "xml_report": "/content/DSC620_Food_Prices_Lebanon/reports/evidence/pytest_results.xml"
+}

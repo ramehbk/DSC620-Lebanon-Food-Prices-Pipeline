@@ -1,0 +1,36 @@
+.env
+__pycache__/
+.pytest_cache/
+data/staging/
+data/processed/
+logs/
+*.duckdb
+
+# Python generated files
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments and secrets
+.env.*
+!.env.example
+.venv/
+venv/
+*.pem
+*.key
+
+# Operating system and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary logs and local processes
+*.log
+*.pid
+
+# Development backups
+README_before_final_documentation.md
+dashboard/app_before_*.py
+
+# Local temporary files
+*.tmp
+*.bak

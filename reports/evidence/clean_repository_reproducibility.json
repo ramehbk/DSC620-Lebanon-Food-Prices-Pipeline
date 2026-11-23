@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "eligible_repository_files": 105,
+  "pipeline_return_code": 0,
+  "pytest_return_code": 0,
+  "fact_rows": 6935,
+  "elapsed_seconds": 5.98,
+  "test_output": "................                                                         [100%]\n16 passed in 1.29s\n"
+}

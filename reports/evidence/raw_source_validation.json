@@ -1,0 +1,215 @@
+{
+  "total_manifests": 23,
+  "summary": {
+    "PASS": 23
+  },
+  "results": [
+    {
+      "manifest": "cas_cpi_2019_01_manifest.json",
+      "source_file": "cas_cpi_2019_01_original.json",
+      "status": "PASS",
+      "actual_sha256": "f0e7fbe0faf8bc3377892b0e527b0ce92de9feb161cffb9ff5c8f38288bad2bf",
+      "expected_hashes": [
+        "f0e7fbe0faf8bc3377892b0e527b0ce92de9feb161cffb9ff5c8f38288bad2bf"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_02_manifest.json",
+      "source_file": "cas_cpi_2019_02_original.json",
+      "status": "PASS",
+      "actual_sha256": "21b4d3baa7d163713c1aa49d8df6dec2209999dd8052df141aeeabffd9572205",
+      "expected_hashes": [
+        "21b4d3baa7d163713c1aa49d8df6dec2209999dd8052df141aeeabffd9572205"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_03_manifest.json",
+      "source_file": "cas_cpi_2019_03_original.json",
+      "status": "PASS",
+      "actual_sha256": "154ff96c6062a7efe8de801e2cdc7c8ab64db921d2d1f5e62f5fe961076f40c5",
+      "expected_hashes": [
+        "154ff96c6062a7efe8de801e2cdc7c8ab64db921d2d1f5e62f5fe961076f40c5"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_04_manifest.json",
+      "source_file": "cas_cpi_2019_04_original.json",
+      "status": "PASS",
+      "actual_sha256": "d4d1b584222a02a9de7efd90a906d99408d4ba00c9eade9158b50c49e9003cb3",
+      "expected_hashes": [
+        "d4d1b584222a02a9de7efd90a906d99408d4ba00c9eade9158b50c49e9003cb3"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_05_manifest.json",
+      "source_file": "cas_cpi_2019_05_original.json",
+      "status": "PASS",
+      "actual_sha256": "259935a17e6c96fc165d72c30ae201ea5d8befe845fd2a98aad8cc868b4401e9",
+      "expected_hashes": [
+        "259935a17e6c96fc165d72c30ae201ea5d8befe845fd2a98aad8cc868b4401e9"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_06_manifest.json",
+      "source_file": "cas_cpi_2019_06_original.json",
+      "status": "PASS",
+      "actual_sha256": "91fd6f908c9dde788a2d2db82a471a30a0bdae9a62d4b87546f1fbccdc2079bc",
+      "expected_hashes": [
+        "91fd6f908c9dde788a2d2db82a471a30a0bdae9a62d4b87546f1fbccdc2079bc"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_07_manifest.json",
+      "source_file": "cas_cpi_2019_07_original.json",
+      "status": "PASS",
+      "actual_sha256": "53ad54eb041241e522ff44ce372baa021dbd032f9083dd8e173cc790d2e74414",
+      "expected_hashes": [
+        "53ad54eb041241e522ff44ce372baa021dbd032f9083dd8e173cc790d2e74414"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_08_manifest.json",
+      "source_file": "cas_cpi_2019_08_original.json",
+      "status": "PASS",
+      "actual_sha256": "d2d41e4da82e5cee4ea4b82a139bc6877a35e0d816764859803b8f8d1988acf4",
+      "expected_hashes": [
+        "d2d41e4da82e5cee4ea4b82a139bc6877a35e0d816764859803b8f8d1988acf4"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_09_manifest.json",
+      "source_file": "cas_cpi_2019_09_original.json",
+      "status": "PASS",
+      "actual_sha256": "7e35ab0c73c6276ad2cbee998f9ba8994ce682819e327fdd5f5f105145424b4f",
+      "expected_hashes": [
+        "7e35ab0c73c6276ad2cbee998f9ba8994ce682819e327fdd5f5f105145424b4f"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_10_manifest.json",
+      "source_file": "cas_cpi_2019_10_original.json",
+      "status": "PASS",
+      "actual_sha256": "b1e99a71be32f194ed00b62f321e6e80950b5d969b3b9f5fec9e120c26cbc65d",
+      "expected_hashes": [
+        "b1e99a71be32f194ed00b62f321e6e80950b5d969b3b9f5fec9e120c26cbc65d"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_11_manifest.json",
+      "source_file": "cas_cpi_2019_11_original.json",
+      "status": "PASS",
+      "actual_sha256": "a8f824f4b6b2c1162faca8e7ce05f2d8d1037c75fd4b99187d7cb01368bbef03",
+      "expected_hashes": [
+        "a8f824f4b6b2c1162faca8e7ce05f2d8d1037c75fd4b99187d7cb01368bbef03"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2019_12_manifest.json",
+      "source_file": "cas_cpi_2019_12_original.json",
+      "status": "PASS",
+      "actual_sha256": "017c19b518da44c085c824517a3de2306a2925e5b805ef6ea5ba821ae3f21c86",
+      "expected_hashes": [
+        "017c19b518da44c085c824517a3de2306a2925e5b805ef6ea5ba821ae3f21c86"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_01_manifest.json",
+      "source_file": "cas_cpi_2020_01_original.json",
+      "status": "PASS",
+      "actual_sha256": "5d29884d412a9f0ae30c650482f9386f36afd6030dc4e5589cbf4468c1475fd8",
+      "expected_hashes": [
+        "5d29884d412a9f0ae30c650482f9386f36afd6030dc4e5589cbf4468c1475fd8"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_02_manifest.json",
+      "source_file": "cas_cpi_2020_02_original.json",
+      "status": "PASS",
+      "actual_sha256": "bbb7874299ce862fa1fd26e8a48ddc2db2274d83f16088928bb0752c7d3c50b1",
+      "expected_hashes": [
+        "bbb7874299ce862fa1fd26e8a48ddc2db2274d83f16088928bb0752c7d3c50b1"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_03_manifest.json",
+      "source_file": "cas_cpi_2020_03_original.json",
+      "status": "PASS",
+      "actual_sha256": "8c7694b744953e972543a80becfbb94e6053ded37c31c3394bd0852ad37fcd16",
+      "expected_hashes": [
+        "8c7694b744953e972543a80becfbb94e6053ded37c31c3394bd0852ad37fcd16"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_04_manifest.json",
+      "source_file": "cas_cpi_2020_04_original.json",
+      "status": "PASS",
+      "actual_sha256": "f2d9cf307854d3bc021cf6f9300f1ab3dfcd30e8664693dadbae72215bf2ed1f",
+      "expected_hashes": [
+        "f2d9cf307854d3bc021cf6f9300f1ab3dfcd30e8664693dadbae72215bf2ed1f"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_05_manifest.json",
+      "source_file": "cas_cpi_2020_05_original.json",
+      "status": "PASS",
+      "actual_sha256": "7c144022e16d97bba96c94ea6a01a3738fca4cc5d725691b45c2727152799311",
+      "expected_hashes": [
+        "7c144022e16d97bba96c94ea6a01a3738fca4cc5d725691b45c2727152799311"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_06_manifest.json",
+      "source_file": "cas_cpi_2020_06_original.json",
+      "status": "PASS",
+      "actual_sha256": "393bfd291cf68c82e51a97005271872772e82967f7e943e5fb4da3390509c385",
+      "expected_hashes": [
+        "393bfd291cf68c82e51a97005271872772e82967f7e943e5fb4da3390509c385"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_2020_07_manifest.json",
+      "source_file": "cas_cpi_2020_07_original.json",
+      "status": "PASS",
+      "actual_sha256": "fe94e14306baaa0f396dd5d4261d44a7acf57976ac5ceaaf808cb5f02a394692",
+      "expected_hashes": [
+        "fe94e14306baaa0f396dd5d4261d44a7acf57976ac5ceaaf808cb5f02a394692"
+      ]
+    },
+    {
+      "manifest": "cas_cpi_bootstrap_manifest.json",
+      "source_file": "cas_cpi_bootstrap_original.json",
+      "status": "PASS",
+      "actual_sha256": "24e1d8760b2eab7b7befcb875ffb9b819e628f4a81b68ba62628c83d48253391",
+      "expected_hashes": [
+        "24e1d8760b2eab7b7befcb875ffb9b819e628f4a81b68ba62628c83d48253391"
+      ]
+    },
+    {
+      "manifest": "wfp_food_prices_manifest.json",
+      "source_file": "wfp_food_prices_original.csv",
+      "status": "PASS",
+      "actual_sha256": "23b2c20ef22494989c68c065117e4ccfc592d8f2b20d1a6a3c67e79c06683f20",
+      "expected_hashes": [
+        "23b2c20ef22494989c68c065117e4ccfc592d8f2b20d1a6a3c67e79c06683f20"
+      ]
+    },
+    {
+      "manifest": "world_bank_official_fx_manifest.json",
+      "source_file": "world_bank_official_fx_2019_2026_original.json",
+      "status": "PASS",
+      "actual_sha256": "00bc262f9e4e78dfc5ca532f2ef5c1fbc8aa1f02503aac8fa13fca0d75bfe6f3",
+      "expected_hashes": [
+        "00bc262f9e4e78dfc5ca532f2ef5c1fbc8aa1f02503aac8fa13fca0d75bfe6f3"
+      ]
+    },
+    {
+      "manifest": "world_bank_unofficial_fx_manifest.json",
+      "source_file": "world_bank_unofficial_fx_original.csv",
+      "status": "PASS",
+      "actual_sha256": "8a881831e5ae7c51c310767b56bd2000a849337f07be1d07c59ef85a59830e02",
+      "expected_hashes": [
+        "8a881831e5ae7c51c310767b56bd2000a849337f07be1d07c59ef85a59830e02"
+      ]
+    }
+  ]
+}

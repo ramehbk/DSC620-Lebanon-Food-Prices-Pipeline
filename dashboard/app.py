@@ -242,42 +242,96 @@ def update_prices(commodity, market, currency):
     Input("commodity", "value")
 )
 def update_macro(_commodity):
+    # Ensure Plotly connects points in chronological order.
+    chart_macro = macro.sort_values("month").reset_index(drop=True)
+
+    # Exchange-rate chart: monthly unofficial vs annual official FX.
     fig_fx = go.Figure()
 
     fig_fx.add_trace(go.Scatter(
-        x=macro["month"],
-        y=macro["unofficial_fx_lbp_per_usd"],
-        name="Unofficial monthly FX",
-        mode="lines"
+        x=chart_macro["month"],
+        y=chart_macro["unofficial_fx_lbp_per_usd"],
+        name="Unofficial FX (monthly)",
+        mode="lines",
+        connectgaps=False,
+        line={"width": 2.5},
+        hovertemplate="%{x|%b %Y}<br>"
+                      "Unofficial: %{y:,.2f} LBP/USD"
+                      "<extra></extra>"
     ))
 
     fig_fx.add_trace(go.Scatter(
-        x=macro["month"],
-        y=macro["official_fx_lbp_per_usd"],
-        name="Official annual FX",
+        x=chart_macro["month"],
+        y=chart_macro["official_fx_lbp_per_usd"],
+        name="Official FX (annual)",
         mode="lines",
-        line={"dash": "dash"}
+        connectgaps=False,
+        line={
+            "dash": "dash",
+            "shape": "hv",
+            "width": 2.5
+        },
+        hovertemplate="%{x|%b %Y}<br>"
+                      "Annual official: %{y:,.2f} LBP/USD"
+                      "<extra></extra>"
     ))
 
     fig_fx.update_layout(
-        title="Unofficial vs official exchange rates",
+        title="Lebanon exchange rates: unofficial vs official",
         xaxis_title="Month",
         yaxis_title="LBP per USD",
-        template="plotly_white"
+        template="plotly_white",
+        hovermode="x unified",
+        legend={
+            "orientation": "h",
+            "y": 1.12,
+            "x": 0
+        },
+        margin={"l": 65, "r": 25, "t": 100, "b": 65},
+        annotations=[{
+            "text": "Official FX is annual; 2026 is unavailable.",
+            "xref": "paper",
+            "yref": "paper",
+            "x": 0,
+            "y": -0.25,
+            "showarrow": False,
+            "font": {"size": 11, "color": "#666666"}
+        }]
     )
 
-    fig_cpi = px.line(
-        macro,
-        x="month",
-        y="food_cpi_index",
-        title="CAS Food CPI — Lebanon",
-        labels={
-            "month": "Month",
-            "food_cpi_index": "Food CPI index"
-        }
-    )
+    # CAS Food CPI: retain the missing May 2020 observation.
+    fig_cpi = go.Figure()
 
-    fig_cpi.update_layout(template="plotly_white")
+    fig_cpi.add_trace(go.Scatter(
+        x=chart_macro["month"],
+        y=chart_macro["food_cpi_index"],
+        name="CAS Food CPI",
+        mode="lines",
+        connectgaps=False,
+        line={"width": 2.5},
+        hovertemplate="%{x|%b %Y}<br>"
+                      "Food CPI: %{y:,.2f}"
+                      "<extra></extra>"
+    ))
+
+    fig_cpi.update_layout(
+        title="CAS Food Consumer Price Index — Lebanon",
+        xaxis_title="Month",
+        yaxis_title="Food CPI index",
+        template="plotly_white",
+        hovermode="x unified",
+        showlegend=False,
+        margin={"l": 65, "r": 25, "t": 80, "b": 65},
+        annotations=[{
+            "text": "May 2020 CPI unavailable; no interpolation.",
+            "xref": "paper",
+            "yref": "paper",
+            "x": 0,
+            "y": -0.25,
+            "showarrow": False,
+            "font": {"size": 11, "color": "#666666"}
+        }]
+    )
 
     fig_coverage = px.bar(
         coverage,

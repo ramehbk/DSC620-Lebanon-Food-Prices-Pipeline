@@ -230,3 +230,30 @@ Supporting evidence is stored under `reports/evidence/`, including:
 Raw files are preserved without modification, with SHA-256 integrity checks. Transformation logic is implemented in reusable Python modules, and automated tests verify expected outputs and detect selected failure conditions.
 
 The pipeline can be rerun from the stored raw inputs using `python run_pipeline.py`.
+
+## Quarantine and row reconciliation
+
+The pipeline separates invalid WFP records from observations
+outside the defined study scope. Invalid in-scope records are
+stored in `data/processed/wfp_quarantine.parquet` with their
+source-row number and rejection reason.
+
+Business-scope exclusions are stored separately in
+`data/processed/wfp_scope_exclusions.parquet`.
+
+| Classification | Records |
+| --- | ---: |
+| Raw WFP records | 40,702 |
+| Loaded observations | 6,935 |
+| Quarantined invalid records | 0 |
+| Outside analysis scope | 33,767 |
+
+All 40,702 records reconcile. The DuckDB warehouse also includes
+a `wfp_quarantine` table.
+
+Synthetic invalid-record tests verify that quarantine works even
+though no invalid in-scope records were found in the current
+source dataset.
+
+The full pipeline passes 65 quality checks, and the pytest suite
+contains 20 automated tests.

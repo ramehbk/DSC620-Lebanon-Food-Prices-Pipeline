@@ -34,3 +34,5 @@ dashboard/app_before_*.py
 # Local temporary files
 *.tmp
 *.bak
+reports/evidence/document_backups/
+reports/_report_candidate.pdf

@@ -1,0 +1,50 @@
+name: DSC620 Pipeline CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pipeline-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install pytest
+
+      - name: Run complete data pipeline
+        run: python run_pipeline.py
+
+      - name: Run automated tests
+        run: python -m pytest tests -q
+
+      - name: Upload validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dsc620-validation-evidence
+          path: |
+            reports/evidence/pipeline_execution_report.json
+            reports/evidence/pipeline_warehouse_quality.json
+            data/processed/wfp_row_reconciliation.json
+          if-no-files-found: warn
+          retention-days: 14

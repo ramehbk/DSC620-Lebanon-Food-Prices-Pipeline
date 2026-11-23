@@ -1,32 +1,45 @@
 {
-  "timestamp_utc": "2026-11-23T12:48:46.753206+00:00",
+  "timestamp_utc": "2026-11-23T15:48:59.666577+00:00",
   "overall_status": "PASS",
+  "wfp_reconciliation": {
+    "source": "WFP Food Prices Lebanon",
+    "raw_records": 40702,
+    "loaded_records": 6935,
+    "quarantined_records": 0,
+    "out_of_scope_records": 33767,
+    "reconciled": true
+  },
   "records": 6935,
   "columns": 30,
   "raw_checks_passed": 23,
   "integration_checks_passed": 22,
   "warehouse_checks_passed": 20,
-  "duration_seconds": 1.06,
+  "duration_seconds": 6.68,
   "steps": [
     {
       "step": "1. Validate immutable raw sources",
       "status": "PASS",
-      "duration_seconds": 0.07
+      "duration_seconds": 0.41
+    },
+    {
+      "step": "1B. Classify WFP records and build quarantine",
+      "status": "PASS",
+      "duration_seconds": 4.55
     },
     {
       "step": "2. Transform WFP food prices",
       "status": "PASS",
-      "duration_seconds": 0.2
+      "duration_seconds": 0.27
     },
     {
       "step": "3. Transform unofficial exchange rates",
       "status": "PASS",
-      "duration_seconds": 0.05
+      "duration_seconds": 0.1
     },
     {
       "step": "4. Transform CAS food CPI",
       "status": "PASS",
-      "duration_seconds": 0.26
+      "duration_seconds": 0.45
     },
     {
       "step": "5. Transform World Bank official FX",
@@ -36,22 +49,22 @@
     {
       "step": "6. Integrate four sources",
       "status": "PASS",
-      "duration_seconds": 0.08
+      "duration_seconds": 0.11
     },
     {
       "step": "7. Run integration quality checks",
       "status": "PASS",
-      "duration_seconds": 0.01
+      "duration_seconds": 0.02
     },
     {
       "step": "8. Build DuckDB star schema",
       "status": "PASS",
-      "duration_seconds": 0.3
+      "duration_seconds": 0.56
     },
     {
       "step": "9. Run warehouse SQL quality checks",
       "status": "PASS",
-      "duration_seconds": 0.04
+      "duration_seconds": 0.07
     }
   ]
 }

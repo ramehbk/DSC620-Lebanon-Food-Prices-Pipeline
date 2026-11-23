@@ -117,4 +117,12 @@ def test_pipeline_success_report_contains_quality_counts():
     assert report["raw_checks_passed"] == 23
     assert report["integration_checks_passed"] == 22
     assert report["warehouse_checks_passed"] == 20
-    assert len(report["steps"]) == 9
+    assert len(report["steps"]) == 10
+
+    reconciliation = report["wfp_reconciliation"]
+
+    assert reconciliation["reconciled"] is True
+    assert reconciliation["raw_records"] == 40702
+    assert reconciliation["loaded_records"] == 6935
+    assert reconciliation["quarantined_records"] == 0
+    assert reconciliation["out_of_scope_records"] == 33767

@@ -134,6 +134,22 @@ def run_pipeline():
         integrated = PROCESSED / "pipeline_integrated.parquet"
         database = PROCESSED / "pipeline_warehouse.duckdb"
 
+        build_quarantine = load_function(
+            "src/quality/wfp_quarantine.py",
+            "build_wfp_quarantine"
+        )
+
+        quarantine_result = execute(
+            "1B. Classify WFP records and build quarantine",
+            lambda: build_quarantine(
+                RAW / "wfp_food_prices_original.csv",
+                PROCESSED
+            )
+        )
+
+        if not quarantine_result["reconciled"]:
+            raise RuntimeError("WFP row reconciliation failed")
+
         execute(
             "2. Transform WFP food prices",
             lambda: transform_wfp(
@@ -239,6 +255,7 @@ def run_pipeline():
                 timezone.utc
             ).isoformat(),
             "overall_status": "PASS",
+            "wfp_reconciliation": quarantine_result,
             "records": len(df),
             "columns": len(df.columns),
             "raw_checks_passed": raw_passed,

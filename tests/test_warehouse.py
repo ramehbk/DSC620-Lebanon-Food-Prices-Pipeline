@@ -37,6 +37,7 @@ def test_expected_star_schema_tables():
         "dim_market",
         "dim_commodity",
         "fact_food_prices",
+        "wfp_quarantine",
     }
 
 
@@ -127,3 +128,20 @@ def test_warehouse_checker_detects_corrupted_data(tmp_path):
     )
 
     assert negative_price_check["passed"] is False
+
+
+def test_quarantine_table_has_rejection_metadata():
+    with duckdb.connect(str(DATABASE), read_only=True) as con:
+        columns = {
+            row[1] for row in con.execute(
+                "PRAGMA table_info('wfp_quarantine')"
+            ).fetchall()
+        }
+
+        count = con.execute(
+            "SELECT COUNT(*) FROM wfp_quarantine"
+        ).fetchone()[0]
+
+    assert "source_row_number" in columns
+    assert "rejection_reason" in columns
+    assert count == 0

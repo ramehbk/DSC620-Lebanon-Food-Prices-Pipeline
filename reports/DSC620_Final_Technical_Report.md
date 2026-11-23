@@ -62,7 +62,7 @@ These annual values are joined by year and are not treated as independent monthl
 
 The pipeline follows the sequence:
 
-**Raw files → Integrity validation → Source transformations → Staging → Integration → Quality testing → DuckDB warehouse → Analytical views → Dashboard**
+**Raw files → Integrity validation → WFP quarantine classification → Source transformations → Staging → Integration → Quality testing → DuckDB warehouse → Analytical views → Dashboard**
 
 The main execution command is:
 
@@ -97,8 +97,35 @@ The recorded execution passed:
 - 23 raw integrity checks
 - 22 integrated data quality checks
 - 20 warehouse quality checks
-- 16 automated pytest tests
+- 20 automated pytest tests
 - 6 dashboard HTTP smoke checks
+
+
+### 4.4 Quarantine and row reconciliation
+
+The pipeline separates invalid records from observations excluded
+by the defined business scope. Invalid in-scope WFP records are
+stored in `data/processed/wfp_quarantine.parquet`, retaining the
+source-row number and rejection reason. Out-of-scope observations
+are recorded separately in
+`data/processed/wfp_scope_exclusions.parquet`.
+
+| WFP record classification | Count |
+| --- | ---: |
+| Raw source observations | 40,702 |
+| Retained for analysis | 6,935 |
+| Quarantined as invalid | 0 |
+| Excluded by business scope | 33,767 |
+
+The counts reconcile exactly:
+40,702 = 6,935 + 0 + 33,767.
+
+The zero quarantine count reflects the current source data, not
+an absence of validation. Permanent synthetic-data tests verify
+that malformed dates, missing or non-positive prices, missing
+market identifiers, and invalid commodity identifiers are
+classified correctly. Scope exclusions are not misreported as
+data-quality failures.
 
 ## 5. Dimensional Data Warehouse
 
@@ -116,7 +143,7 @@ The warehouse is implemented in DuckDB.
 
 The schema uses primary keys, foreign keys, and a unique business grain.
 
-Five analytical views support the dashboard and reporting queries.
+The warehouse also contains a `wfp_quarantine` table with rejection metadata. It currently has zero rows. Five analytical views support the dashboard and reporting queries.
 
 ## 6. Analytical Results
 
@@ -206,7 +233,7 @@ Its recorded HTTP smoke test passed six checks, including application startup, l
 
 ## 8. Testing and Reproducibility
 
-The project includes automated tests for normal operation and selected failure conditions.
+The project includes automated tests for normal operation, selected failure conditions, quarantine classification, business-scope exclusions, and row reconciliation.
 
 Examples include detecting:
 
@@ -219,7 +246,7 @@ Examples include detecting:
 - Missing raw manifests
 - Corrupted warehouse data
 
-The complete pytest suite passed **16 of 16 tests**.
+The complete pytest suite passed **20 of 20 tests**.
 
 The integrated pipeline output was compared with the validated reference dataset and matched across all 6,935 records and 30 columns.
 
@@ -266,7 +293,7 @@ The project includes:
 - Integrated Parquet datasets
 - DuckDB star-schema database
 - Analytical SQL views
-- Automated quality tests
+- Automated quality tests and WFP quarantine validation
 - Interactive Dash dashboard
 - Pipeline execution report
 - Pytest and dashboard smoke-test reports
@@ -281,3 +308,17 @@ This project demonstrates a reproducible data engineering workflow that integrat
 The main contribution is the validated pipeline and dimensional data model, rather than a claim of causal economic inference.
 
 Automated tests, preserved raw inputs, explicit missing-value rules, and documented transformation logic make the resulting data suitable for transparent descriptive analysis and further investigation.
+
+## 12. AI-Assisted Development Disclosure
+
+Generative AI tools, including ChatGPT, were used to assist
+with code development, debugging, test design, documentation,
+and report preparation. The project implementation was
+executed and evaluated using the collected datasets, with
+pipeline outputs, data-quality results, and automated tests
+checked through Google Colab.
+
+AI-generated suggestions were reviewed and incorporated
+into the project workflow. The reported dataset counts,
+analytical results, and validation outcomes are based on
+the executed pipeline rather than unverified AI outputs.

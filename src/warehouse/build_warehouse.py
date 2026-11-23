@@ -159,6 +159,22 @@ def build_warehouse(integrated_path, database_path, views_sql_path):
             ORDER BY month, market_id, commodity_id
         """)
 
+        # Store rejected WFP records separately from the fact table.
+        quarantine_path = (
+            database_path.parent / "wfp_quarantine.parquet"
+        )
+
+        if not quarantine_path.exists():
+            raise FileNotFoundError(
+                f"Missing quarantine dataset: {quarantine_path}"
+            )
+
+        con.execute(
+            "CREATE TABLE wfp_quarantine AS "
+            "SELECT * FROM read_parquet(?)",
+            [str(quarantine_path)]
+        )
+
         # Use the saved, previously validated view definitions.
         views_sql = views_sql_path.read_text(encoding="utf-8")
         con.execute(views_sql)
@@ -172,6 +188,7 @@ def build_warehouse(integrated_path, database_path, views_sql_path):
                 "dim_market",
                 "dim_commodity",
                 "fact_food_prices",
+                "wfp_quarantine",
                 "vw_food_prices_detail",
                 "vw_monthly_commodity_prices",
                 "vw_market_commodity_prices",

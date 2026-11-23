@@ -1,7 +1,7 @@
 {
-  "timestamp_utc": "2026-11-23T12:48:46.752584+00:00",
-  "database": "/content/DSC620_Food_Prices_Lebanon/data/processed/pipeline_warehouse.duckdb",
-  "sql_file": "/content/DSC620_Food_Prices_Lebanon/src/warehouse/warehouse_quality_checks.sql",
+  "timestamp_utc": "2026-11-23T15:48:59.665876+00:00",
+  "database": "/content/DSC620_GitHub_Latest/data/processed/pipeline_warehouse.duckdb",
+  "sql_file": "/content/DSC620_GitHub_Latest/src/warehouse/warehouse_quality_checks.sql",
   "total_checks": 20,
   "passed_checks": 20,
   "failed_checks": 0,

@@ -532,7 +532,7 @@ The following files represent the official final project deliverables.
 
 | Deliverable | File |
 |---|---|
-| Final technical report | [Final Report (PDF)](reports/Final_Report.pdf) |
+| Final technical report | [Final Report (PDF)](reports/FInal_Report.pdf) |
 | Final presentation | [Presentation (PDF)](reports/DSC620_Final_Presentation.pdf) |
 | Editable presentation | [Presentation (PowerPoint)](reports/DSC620_Final_Presentation.pptx) |
 
